@@ -1,0 +1,67 @@
+WR GPS COLOR LICENSE - CLOSED SOURCE
+====================================
+Copyright (c) 2026 Warraa / WR. All rights reserved.
+
+WR GPS Color ("the Software") is CLOSED SOURCE, proprietary software owned by
+Warraa / WR. "The Software" means the WR_GPSColor.asi file, everything built
+into it and every other file in this package made by WR. The Software is
+licensed to you, not sold. Using it means you accept this license. If you do
+not accept it, do not use it and delete it.
+
+
+1. WHAT YOU MAY DO
+------------------
+- Use the Software for free, on your own PC, in story mode.
+- Share pictures and videos you make with it. They are yours.
+- Change its settings file (WR_GPSColor.json) for your own use.
+- Link to its page on GitHub.
+- A launcher or mod list may show it and download it from its GitHub releases
+  for its users, unchanged and for free.
+- A launcher, a mod list or an antivirus company may scan and check the file to
+  see that it is safe.
+
+
+2. WHAT YOU MAY NOT DO
+----------------------
+- Reverse engineer, decompile, disassemble or patch the Software, with any
+  tool, AI tools included, except for the safety check in section 1.
+- Re-upload, mirror, rent, sell or resell the Software, alone or inside a pack,
+  without written permission from Warraa.
+- Share a changed copy of the Software.
+- Remove or change this license, any copyright notice or the WR name.
+
+
+3. SOURCE CODE
+--------------
+The source code is not published. If you need a fix, open a ticket on the WR
+Discord: discord.gg/FKJ27bhqfJ
+
+
+4. ENDING THIS LICENSE
+----------------------
+If you break any part of this license, your right to use the Software ends at
+once: stop using it and delete every copy you have.
+
+
+5. THIRD-PARTY PARTS
+--------------------
+Work by others that the Software builds on keeps its own license, listed in
+THIRD-PARTY-NOTICES.txt. This license does not change them.
+
+
+6. NO WARRANTY
+--------------
+The Software is given "as is", without any warranty. You use it at your own
+risk. Warraa / WR is not responsible for any damage, data loss, crashes or any
+other problem from using it. WR GPS Color is not made by, connected to or
+endorsed by Rockstar Games or Take-Two Interactive.
+
+
+7. CHANGES
+----------
+Warraa / WR may change this license with any new version. The license that
+comes with a version is the one for that version.
+
+
+Contact: WR Discord - discord.gg/FKJ27bhqfJ
+MADE BY WR | WARRAA_
